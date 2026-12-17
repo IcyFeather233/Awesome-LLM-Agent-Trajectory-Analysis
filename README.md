@@ -238,6 +238,7 @@ From 1,652 initially retrieved papers, 55 were retained for final analysis.
 - The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break <a href="https://arxiv.org/abs/2604.11978" target="_blank"><img src="https://img.shields.io/badge/arXiv_2026-red" alt="arXiv 2026 Badge"></a>
 - Evaluating Code Slop in Long-Horizon Coding Agents <a href="https://openreview.net/forum?id=VLgFkLRUfV" target="_blank"><img src="https://img.shields.io/badge/COLM_Workshop_2026-blue" alt="COLM Workshop 2026 Badge"></a>
 - What Makes an LLM a Good Optimizer? A Trajectory Analysis of LLM-Guided Evolutionary Search <a href="https://arxiv.org/abs/2604.19440" target="_blank"><img src="https://img.shields.io/badge/ACL_2026_Findings-blue" alt="ACL 2026 Findings Badge"></a>
+- Precise Records, Unstable Meanings: Measurement Validity and Unsupported Claims Derived from AI Agent Telemetry <a href="https://doi.org/10.5281/zenodo.21652317" target="_blank"><img src="https://img.shields.io/badge/Preprint_2026-red" alt="Preprint 2026 Badge"></a>
 
 ## Open Challenges
 
